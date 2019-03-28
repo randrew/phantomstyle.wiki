@@ -1,3 +1,5 @@
+Phantom compared to Fusion at 1x and 2x, in left-to-right and right-to-left.
+
 ## 1x left-to-right
 
 ![](https://cancel.fm/static/phantom_images/phantom_gallery_1x_ltr.png) 
